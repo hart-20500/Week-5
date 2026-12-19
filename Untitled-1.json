@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "bruin": {
+      "command": "/path/to/bruin",
+      "args": ["mcp"]
+    }
+  }
+}

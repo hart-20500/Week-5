@@ -1,0 +1,19 @@
+name: ingestion.payment_lookup
+type: duckdb.seed
+
+parameters:
+  path: payment_lookup.csv
+
+columns:
+  - name: payment_type_id
+    type: integer
+    description: Numeric code signifying how the passenger paid for the trip
+    primary_key: true
+    checks:
+      - name: not_null
+      - name: unique
+  - name: payment_type_name
+    type: string
+    description: Human-readable name for the payment method
+    checks:
+      - name: not_null
