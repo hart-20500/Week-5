@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "bruin": {
+      "command": "/home/codespace/.local/bin/bruin",
+      "args": ["mcp"]
+    }
+  }
+}
